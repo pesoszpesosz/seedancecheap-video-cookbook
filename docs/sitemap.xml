@@ -82,7 +82,15 @@
       <video:publication_date>2026-11-03T21:09:53.547941+00:00</video:publication_date>
       <video:requires_subscription>no</video:requires_subscription>
     </video:video></url>
-  <url><loc>https://pesoszpesosz.github.io/seedancecheap-video-cookbook/match-cut.html</loc></url>
+  <url><loc>https://pesoszpesosz.github.io/seedancecheap-video-cookbook/match-cut.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pesoszpesosz.github.io/seedancecheap-video-cookbook/orange-moon-poster.jpg</video:thumbnail_loc>
+      <video:title>Turn an orange into a full moon in one cut</video:title>
+      <video:description>An illustrated match cut demonstration. Align two circles, adjust the size, then restore opacity and remove the overlap.</video:description>
+      <video:content_loc>https://pesoszpesosz.github.io/seedancecheap-video-cookbook/orange-moon.mp4</video:content_loc>
+      <video:publication_date>2026-12-26T00:22:45Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video></url>
   <url><loc>https://pesoszpesosz.github.io/seedancecheap-video-cookbook/motion-remix.html</loc></url>
   <url><loc>https://pesoszpesosz.github.io/seedancecheap-video-cookbook/native-1080p.html</loc>
     <video:video>
