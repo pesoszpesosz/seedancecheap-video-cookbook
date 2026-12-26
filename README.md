@@ -1,5 +1,7 @@
 # SeedanceCheap: AI action films, VFX and exact prompts
 
+[Plan a match cut for free](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/match-cut.html). Line up two shots, copy both prompts and download a precise edit cue.
+
 Watch complete Seedance 2.5 action and Veo 3.1 Lite transformation films, copy the exact prompts, and see how our team edited the results. The [free creator cookbook](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/) also includes shot planners, Genjutsu source/reference/result examples and a video-cost calculator.
 
 **Build an 8-second API pilot.** [Check live availability and the 720p Veo 3.1 text quote](https://seedancecheap.com/api?model=veo31-text-8s-720&utm_source=github&utm_medium=cookbook&utm_campaign=api_request_guide&utm_content=availability#availability), then [prepare the exact request in the free planner](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/api-request.html?model=veo31-text-8s-720&from=github#prepare-heading). API execution uses 0.25 credit when available, about $0.25 of the optional $99 upfront pack of 100 credits. The smallest pack is $2.50 for one credit.

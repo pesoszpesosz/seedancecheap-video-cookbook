@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free match cut planner for AI video | SeedanceCheap</title>
+  <meta name="description" content="Line up two shots before filming or generating video. Set the framing, copy two prompts and download a frame-accurate edit cue. Free, with no sign-in.">
+  <!-- Discovery metadata: maintained by scripts/update-discovery.mjs -->
+  <link rel="canonical" href="https://pesoszpesosz.github.io/seedancecheap-video-cookbook/match-cut.html">
+  <link rel="icon" type="image/png" href="brand-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SeedanceCheap Creator Cookbook">
+  <meta property="og:title" content="Free match cut planner for AI video | SeedanceCheap">
+  <meta property="og:description" content="Line up two shots before filming or generating video. Set the framing, copy two prompts and download a frame-accurate edit cue. Free, with no sign-in.">
+  <meta property="og:url" content="https://pesoszpesosz.github.io/seedancecheap-video-cookbook/match-cut.html">
+  <meta property="og:image" content="https://pesoszpesosz.github.io/seedancecheap-video-cookbook/brand-icon.png">
+  <meta property="og:image:alt" content="SeedanceCheap studio logo">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free match cut planner for AI video | SeedanceCheap">
+  <meta name="twitter:description" content="Line up two shots before filming or generating video. Set the framing, copy two prompts and download a frame-accurate edit cue. Free, with no sign-in.">
+  <meta name="twitter:image" content="https://pesoszpesosz.github.io/seedancecheap-video-cookbook/brand-icon.png">
+  <!-- /Discovery metadata -->
+  <link rel="alternate" type="application/atom+xml" title="Cookbook updates" href="feed.xml">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#192d29;font:16px/1.5 system-ui,sans-serif}
+main,header,footer{max-width:1080px;padding:0 24px;margin:auto}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{padding-block:22px;border-bottom:1px solid #d5dad0}a{color:#155a4f;text-underline-offset:4px}header a{text-decoration:none;font-weight:bold;letter-spacing:-.03em}
+header span,.label,figcaption{font:600 12px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em}
+h1,h2,p,figure{margin:0}h1{font:normal clamp(40px,6.6vw,78px)/1.08 Georgia,serif;letter-spacing:-.05em;margin:28px 0 9px}
+.lead{font-size:clamp(16px,2vw,20px);color:#445950;margin-bottom:23px}
+.pair,.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+figure{position:relative}svg{display:block;width:100%;border-radius:8px}figcaption{position:absolute;left:12px;bottom:10px;color:white;text-shadow:0 1px 5px #142c2b}
+.key{color:#52605b;font-size:14px;margin:9px 0 24px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}
+h2{font-size:21px;letter-spacing:-.04em;margin:0 0 12px}label{display:block;font-weight:600;font-size:14px}
+input,select,button{font:inherit;border:1px solid #aeb9af;padding:10px 12px;border-radius:6px;color:inherit;background:white}
+input,select{margin-top:5px;width:100%;font-size:16px;font-weight:400;min-width:0}input[type=range]{accent-color:#216655;padding:0;height:22px}
+form>label{margin-top:12px}button{cursor:pointer;background:transparent;font-size:14px;font-weight:bold;padding:10px 14px}button:first-child{color:white;background:#16544a;border-color:#16544a}button:hover{box-shadow:0 0 0 2px #589488}
+:focus-visible{outline:3px solid #db6818;outline-offset:3px}.sheet{background:white;border:1px solid #d6ddd4;padding:22px;border-radius:10px}
+.sheet p{font-size:15px;overflow-wrap:anywhere;margin:4px 0 16px}.label{color:#196455}.sheet .row{justify-content:start;gap:9px}
+#status{font-size:14px;margin-top:8px}aside{max-width:730px;margin:34px 0}aside p{margin:0 0 14px}footer{border-top:1px solid #d5dad0;padding-block:20px;font-size:14px}
+@media(max-width:720px){.workspace{grid-template-columns:1fr;gap:16px}main,header,footer{padding-inline:16px}.pair,.formgrid{gap:9px}figcaption{font-size:10px;left:7px;bottom:6px}header span{font-size:10px}.sheet{padding:16px}input,select{padding:9px}.key{font-size:13px}}
+</style>
+</head>
+<body>
+<header><a href="./">SeedanceCheap / Cookbook</a><span>Editing tools</span></header>
+<main>
+<h1>Plan a match cut</h1>
+<p class="lead">Change the scene. Keep one shape in place. Get two shot prompts and a precise cut point.</p>
+<div class="pair">
+<figure>
+<svg viewBox="0 0 480 252" role="img" aria-label="An orange wheel seen from above on a sunlit coral table">
+<defs>
+<linearGradient id="desk" x2="1" y2="1"><stop stop-color="#fa9a63"/><stop offset="1" stop-color="#b83d25"/></linearGradient>
+<radialGradient id="flesh"><stop stop-color="#ffac29"/><stop offset=".85" stop-color="#ff7918"/><stop offset="1" stop-color="#fa9e1b"/></radialGradient>
+<path id="wedge" d="M1 0L-13 -36Q-12 -40 -8 -40L9 -40Q14 -39 13 -35Z" fill="url(#flesh)" stroke="#ffdda0" stroke-width="1.25"/>
+</defs>
+<path fill="url(#desk)" d="M0 0h480v252H0z"/><path fill="#8b3022" opacity=".27" d="M-25 210L110 0h65L5 252H0ZM15 252L185 0h10L25 252ZM310 252L480 0v252Z"/>
+<g class="mask" visibility="hidden" fill="#ffefc3" stroke="#fff9ee" stroke-width="1.5"><path/></g>
+<g class="guide" transform="translate(240 126) scale(1.35)">
+<circle cx="7" cy="8" r="48" fill="#792812" opacity=".48"/><circle r="48" fill="#ffb628"/><circle r="44" fill="#fff1cd"/>
+<use href="#wedge" transform="rotate(0)"/><use href="#wedge" transform="rotate(36)"/><use href="#wedge" transform="rotate(72)"/><use href="#wedge" transform="rotate(108)"/><use href="#wedge" transform="rotate(144)"/><use href="#wedge" transform="rotate(180)"/><use href="#wedge" transform="rotate(216)"/><use href="#wedge" transform="rotate(252)"/><use href="#wedge" transform="rotate(288)"/><use href="#wedge" transform="rotate(324)"/>
+<circle r="4" fill="#fff1cd"/></g>
+</svg><figcaption>A / Last frame</figcaption></figure>
+<figure>
+<svg viewBox="0 0 480 252" role="img" aria-label="A round moon in the same position above dark mountain ridges">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#111c36"/><stop offset=".8" stop-color="#426a8b"/><stop offset="1" stop-color="#ffc297"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h480v252H0z"/>
+<path stroke="#fff2cd" stroke-width="2" stroke-linecap="round" d="M61 35h.1M81 91h.1M210 27h.1M112 139h.1M358 94h.1M305 53h.1M401 43h.1M421 181h.1M185 70h.1M145 36h.1"/>
+<g class="mask" visibility="hidden" fill="#ffefc3" stroke="#fff9ee" stroke-width="1.5"><path/></g>
+<g class="guide" transform="translate(240 126) scale(1.35)">
+<circle r="51" fill="#fffcdd" opacity=".14"/><circle r="48" fill="#fff4d4"/>
+<path d="M-38 -9q7 -25 28 -28l-4 9 10 18 -13 7 -4 14 -14 -5ZM9 8l13 -14 15 3 -2 14 -14 15 -13 -3Z" opacity=".4" fill="#e1cfb1"/></g>
+<path fill="#223955" d="M0 181L85 213 157 205 240 233 325 206 380 221 480 181V252H0Z"/><path fill="#101d32" d="M0 213L37 221 95 208 186 233 257 222 302 238 406 215 480 208V252H0Z"/>
+</svg><figcaption>B / First frame</figcaption></figure>
+</div>
+<p class="key">The illustration shows your framing. Use any two subjects with a similar outline.</p>
+<div class="workspace">
+<form id="settings">
+<h2>Set up the two shots</h2>
+<div class="formgrid"><label>Subject A<input id="first" maxlength="96" required value="An orange slice on a coral table"></label>
+<label>Subject B<input id="second" maxlength="96" required value="A full moon over mountains"></label>
+<label>Shared outline<select id="shape"><option>circle</option><option>oval</option><option>rectangle</option><option>triangle</option></select></label>
+<label>Position<select id="place"><option value="50">Center</option><option value="33">Left third</option><option value="67">Right third</option></select></label>
+<label>Seconds per shot<select id="seconds"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<label>Timeline (fps)<select id="fps"><option>24</option><option>25</option><option>30</option><option>50</option><option>60</option></select></label></div>
+<label>Subject width <output id="percent" for="size">27%</output> of the frame<input type="range" min="12" max="32" value="27" id="size"></label>
+<p class="key">Your text stays in this tab. Planning is free and uses no generation credits.</p>
+</form>
+<section class="sheet" aria-label="Your edit plan">
+<h2 id="duration">6-second edit</h2>
+<div class="label">Shot A</div><p id="a"></p>
+<div class="label">Shot B</div><p id="b"></p>
+<div class="label">Edit cue</div><p id="cut"></p>
+<div class="row"><button id="copy" type="button">Copy plan</button><button type="button" id="save">Download .txt</button></div>
+<div role="status" id="status"></div>
+<noscript>Turn on JavaScript to customize and download the shot plan.</noscript>
+</section>
+</div>
+<aside><h2>Check the join before making another take</h2>
+<p>Put the first frame of B over the last frame of A at 50% opacity. Move B until the centers line up, then scale it until the edges meet. Restore full opacity, remove the overlap and play the straight cut. If the eye jumps, adjust the crop before you reshoot.</p>
+<p>Try a second exercise with <a id="example" href="https://seedancecheap.com/examples/paper-boat?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=match_cut">the paper boat clip and its original prompt</a>. Pause on the boat and sketch a second object in the same spot. Which frame gives you the clearest outline?</p>
+</aside>
+</main><footer><a href="./#films">Watch the cookbook films</a><a href="https://github.com/pesoszpesosz/seedancecheap-video-cookbook">View the source on GitHub</a></footer>
+<script src="match-cut.js" defer></script>
+</body></html>
