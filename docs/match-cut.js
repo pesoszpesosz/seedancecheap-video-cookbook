@@ -21,7 +21,15 @@ function exampleURL(source) {
   return url.href;
 }
 
-if (typeof module !== 'undefined') module.exports = {matchPlan, exampleURL};
+function builderURL(source) {
+  const url = new URL(exampleURL(source));
+  url.pathname = '/characters';
+  url.searchParams.set('utm_content','character_builder');
+  url.hash = 'builder';
+  return url.href;
+}
+
+if (typeof module !== 'undefined') module.exports = {matchPlan, exampleURL, builderURL};
 if (typeof document !== 'undefined') {
   const $ = id => document.getElementById(id);
   const shapes = {oval:'M-48 0a48 32 0 1 1 96 0a48 32 0 1 1 -96 0', rectangle:'M-48 -32H48V32H-48Z', triangle:'M0 -43L48 43H-48Z'};
@@ -44,7 +52,9 @@ if (typeof document !== 'undefined') {
     $('cut').textContent,'SeedanceCheap  /  Match cut planner'].join('\n\n');
   $('settings').addEventListener('input',refresh);
   $('settings').addEventListener('submit',e => e.preventDefault());
-  $('example').href = exampleURL(new URLSearchParams(location.search).get('from'));
+  const source = new URLSearchParams(location.search).get('from');
+  $('example').href = exampleURL(source);
+  $('builder').href = builderURL(source);
   $('copy').addEventListener('click',async () => {
     try { await navigator.clipboard.writeText(notes()); $('status').textContent='Plan copied.'; }
     catch { $('status').textContent='Clipboard unavailable. Download your plan as text.'; }
