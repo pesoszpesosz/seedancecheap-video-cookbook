@@ -29,7 +29,14 @@ function builderURL(source) {
   return url.href;
 }
 
-if (typeof module !== 'undefined') module.exports = {matchPlan, exampleURL, builderURL};
+function ratesURL(source) {
+  const url = new URL(exampleURL(source));
+  url.pathname = '/studio2/';
+  url.hash = 'models';
+  return url.href;
+}
+
+if (typeof module !== 'undefined') module.exports = {matchPlan, exampleURL, builderURL, ratesURL};
 if (typeof document !== 'undefined') {
   const $ = id => document.getElementById(id);
   const shapes = {oval:'M-48 0a48 32 0 1 1 96 0a48 32 0 1 1 -96 0', rectangle:'M-48 -32H48V32H-48Z', triangle:'M0 -43L48 43H-48Z'};
@@ -55,6 +62,7 @@ if (typeof document !== 'undefined') {
   const source = new URLSearchParams(location.search).get('from');
   $('example').href = exampleURL(source);
   $('builder').href = builderURL(source);
+  $('rates').href = ratesURL(source);
   $('copy').addEventListener('click',async () => {
     try { await navigator.clipboard.writeText(notes()); $('status').textContent='Plan copied.'; }
     catch { $('status').textContent='Clipboard unavailable. Download your plan as text.'; }

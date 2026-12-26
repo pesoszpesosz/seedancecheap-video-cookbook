@@ -4,7 +4,7 @@ import {runInNewContext} from 'node:vm';
 import {readFileSync} from 'node:fs';
 const box={module:{},URL};
 runInNewContext(readFileSync(new URL('../docs/match-cut.js',import.meta.url),'utf8'),box);
-const {matchPlan,exampleURL,builderURL}=box.module.exports;
+const {matchPlan,exampleURL,builderURL,ratesURL}=box.module.exports;
 const defaults={first:'Apple',second:'Moon',place:'33',size:'18',shape:'circle',seconds:'3',fps:'24'};
 test('each available timing gives a gapless cut',()=>{
   for(const fps of [24,25,30,50,60]) for(let s=1;s<=6;s++){
@@ -17,6 +17,7 @@ test('each available timing gives a gapless cut',()=>{
 test('referral preserves only published channel names',()=>{
   for(const name of ['blogger','youtube','facebook','mastodon','wordpress','github']){
     assert.equal(new URL(exampleURL(name)).searchParams.get('utm_source'),name);
+    assert.equal(ratesURL(name),'https://seedancecheap.com/studio2/?utm_source='+name+'&utm_medium=referral&utm_campaign=match_cut#models');
     assert.equal(builderURL(name),'https://seedancecheap.com/characters?utm_source='+name+'&utm_medium=referral&utm_campaign=match_cut&utm_content=character_builder#builder');
   }
   assert.equal(exampleURL('untrusted?example=1'),exampleURL(null));
