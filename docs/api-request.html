@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Submit once, recover the same AI video job | SeedanceCheap</title>
-  <meta name="description" content="Check a private reference PNG in your browser and prepare AI video API requests locally. Review live formats and pricing, save the JSON, and recover a job by request ID.">
+  <meta name="description" content="Check your PNG privately, compare live AI video prices, set a spending limit and recover a video by request ID after a timeout.">
   <!-- Discovery metadata: maintained by scripts/update-discovery.mjs -->
   <link rel="canonical" href="https://pesoszpesosz.github.io/seedancecheap-video-cookbook/api-request.html">
   <link rel="icon" type="image/png" href="brand-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SeedanceCheap Creator Cookbook">
   <meta property="og:title" content="Submit once, recover the same AI video job | SeedanceCheap">
-  <meta property="og:description" content="Check a private reference PNG in your browser and prepare AI video API requests locally. Review live formats and pricing, save the JSON, and recover a job by request ID.">
+  <meta property="og:description" content="Check your PNG privately, compare live AI video prices, set a spending limit and recover a video by request ID after a timeout.">
   <meta property="og:url" content="https://pesoszpesosz.github.io/seedancecheap-video-cookbook/api-request.html">
   <meta property="og:image" content="https://pesoszpesosz.github.io/seedancecheap-video-cookbook/brand-icon.png">
   <meta property="og:image:alt" content="SeedanceCheap studio logo">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Submit once, recover the same AI video job | SeedanceCheap">
-  <meta name="twitter:description" content="Check a private reference PNG in your browser and prepare AI video API requests locally. Review live formats and pricing, save the JSON, and recover a job by request ID.">
+  <meta name="twitter:description" content="Check your PNG privately, compare live AI video prices, set a spending limit and recover a video by request ID after a timeout.">
   <meta name="twitter:image" content="https://pesoszpesosz.github.io/seedancecheap-video-cookbook/brand-icon.png">
   <!-- /Discovery metadata -->
   <style>
@@ -46,12 +46,12 @@
   <main>
     <div class="tag" style="text-align:left;max-width:none">One pilot · one saved request</div>
     <h1>Submit once.<br><span>Recover the same job.</span></h1>
-    <p class="intro">A lost HTTP response should leave you with a recovery path. Prepare your request before sending it, keep the receipt, and use the same job while you wait.</p>
+    <p class="intro">The connection dropped after you pressed send. Did your clip start? Save one request ID before submitting so you can check without paying for a second video.</p>
     <div class="actions">
-      <a class="button" data-site-link href="https://seedancecheap.com/?utm_source=other&amp;utm_medium=cookbook&amp;utm_campaign=api_request_guide&amp;utm_content=trial_offer">Check live generation and funding terms →</a>
-      <a class="button secondary" data-site-link href="https://seedancecheap.com/api?utm_source=other&amp;utm_medium=cookbook&amp;utm_campaign=api_request_guide&amp;utm_content=api_docs">Read the live API documentation</a>
+      <a class="button" data-site-link href="https://seedancecheap.com/api?utm_source=github&amp;utm_medium=cookbook&amp;utm_campaign=studio_api&amp;utm_content=builder">Build a request at live prices →</a>
+      <a class="button secondary" href="#commands-heading">Recover a missing response</a>
     </div>
-    <p class="muted">This page prepares text locally. It does not ask for a key, sign in, send API requests or generate a video. The commands are examples for you to run separately.</p>
+    <p class="muted">Checking a PNG and reading the model list are free. Only run a generation command when you are ready to use your balance. Never paste your API key on this page.</p>
     <ol class="flow" aria-label="Request workflow">
       <li><strong>1. Save</strong><span>Request ID + exact JSON</span></li>
       <li><strong>2. Submit</strong><span>One first request</span></li>
@@ -59,61 +59,20 @@
       <li><strong>4. Review</strong><span>Ready file + full playback</span></li>
     </ol>
 
-    <p>Already using n8n? <a href="#n8n-preflight">Check your format before running a paid step</a>.</p>
-    <p>Using Postman? <a href="#postman-preflight">Download the two read-only portrait checks</a>.</p>
-    <p>Using GitHub Actions? <a href="#github-actions-preflight">See the passing and blocked hosted runs</a>.</p>
-    <p>Using a private image reference? <a href="#png-reference-check">Check your PNG before uploading</a>.</p>
-
     <section class="card" aria-labelledby="prepare-heading">
-      <h2 id="prepare-heading">Prepare a small video pilot</h2>
-      <p id="pilot-intro">Define what a usable result must show before trying it. The proposed paper-boat test below is a simple geometry, water-contact and camera-motion exercise; this particular request has not been generated.</p>
-      <details id="stunt-contact" class="stunt-study">
-        <summary>Watch the wheel-contact test and copy the eight-second prompt</summary>
-        <p>Two animated examples show the difference between a wheel stopping with a gap and a wheel touching its stop. The sound marks the contact frame. This nine-second illustration was built locally as a review guide.</p>
-        <video controls playsinline preload="none" width="360" height="640" poster="stunt-contact-poster.jpg" aria-label="Animated comparison of an early stop and a wheel touching a wedge">
-          <source src="stunt-contact.mp4" type="video/mp4">
-          <a href="stunt-contact.mp4">Open the video</a>.
-        </video>
-        <h3>Copy this proposed scene into the prompt field</h3>
-        <p>Vertical 9:16, eight seconds, one continuous waist-low tracking shot. At 0–1 s a scuffed wheeled hard case rolls out of a service elevator. At 1–4 s an adult courier runs alongside it and gets ahead, holding a rubber doorstop. At 4–6 s the courier sets the wedge in the front wheel’s path. Keep the wheel and wedge visible as the case bumps to a stop. At 6–8 s the courier steadies the handle. End on the case still, just short of a painted floor line. Wheels rumble, one rubber thud at contact, no dialogue or music.</p>
-        <p class="muted">For this proposed pilot, select the eight-second Veo 3.1 recipe and Portrait. Check the exact format and live admission below before choosing funding. On playback, check the first second, the wheel’s contact with the wedge, and the timing of the thud.</p>
-      </details>
-      <label for="pilot-model">Model and length</label>
-      <select id="pilot-model"><option value="seedance-2.5">Seedance 2.5 · 30 seconds · 1 credit</option><option value="seedance-2.0">Seedance 2.0 · 15 seconds · 0.5 credit</option><option value="veo31-text-8s-720">Veo 3.1 text · 8s · 0.25 credit</option><option value="veo31-ingredients-8s-720">Veo 3.1 images · 8s · 0.25 credit</option><option value="veo-3.1">Veo 3.1 legacy · 8 seconds · 0.5 credit</option></select>
-      <div id="ingredient-fields" hidden>
-        <label for="ingredient-ids">Private image reference IDs</label>
-        <textarea id="ingredient-ids" rows="3" maxlength="240" spellcheck="false" autocomplete="off" aria-describedby="ingredient-help ingredient-error" disabled></textarea>
-        <p id="ingredient-help" class="muted">Add one to three IDs, one per line in the order you want to use them. Get these IDs by <a data-site-link href="https://seedancecheap.com/api?utm_source=other&amp;utm_medium=cookbook&amp;utm_campaign=api_request_guide&amp;utm_content=ingredient_references#references">uploading private PNGs through the API</a>. Use an owned or permitted image of an object, setting or clothing without people or faces. The planner keeps the IDs in this page and your downloaded JSON.</p>
-        <p id="ingredient-error" class="error" aria-live="polite"></p>
-        <p><a href="#png-reference-check">Check your PNG locally before requesting a reference ID</a>.</p>
-        <p class="muted">Try a picture of your own folded paper boat. Ask for a slow push toward the bow while the folds and colour stay visible. Ingredient images guide what appears in the scene. For timed start and end frames, check that separate recipe.</p>
-        <p><a href="https://seedancecheap.com/v1/models">Check the live model catalog and credit price</a>. Find <code>veo31-ingredients-8s-720</code>.</p>
-      </div>
-      <label for="pilot-format">720p format</label>
-      <select id="pilot-format"><option value="16:9">Landscape · 1280×720</option><option value="9:16">Portrait · 720×1280</option></select>
-      <p style="margin-top:12px"><span id="pilot-terms" class="pill">30-second request · 1 credit if paid · 16:9 · requested 1280×720</span></p>
-      <p><strong>Before submitting or buying credits:</strong> <a id="model-availability" data-site-link target="_blank" rel="noopener" href="https://seedancecheap.com/api?model=seedance-2.5&amp;utm_source=other&amp;utm_medium=cookbook&amp;utm_campaign=api_request_guide&amp;utm_content=availability#availability">Review the live quote and formats (new tab)</a>. Confirm that the selected orientation and size are listed. If capacity or the exact format cannot be verified, wait before starting a new request. Keep any existing job’s request ID and settings unchanged.</p>
-      <p id="raw-availability" class="muted" hidden><a target="_blank" rel="noopener">Open the raw availability JSON (new tab)</a>. Check <code>generation_status</code> and <code>available_formats</code> before submitting.</p>
-      <p class="muted">The quarter-credit Veo 3.1 option allocates about $0.25 from the $99 upfront 100-credit pack, or about $0.63 from one $2.50 credit. The Veo options require paid funding. Output dimensions, delivery and creative quality can vary.</p>
-      <details id="six-request-budget" class="stunt-study">
-        <summary>Budget a 30-second edit from eight-second requests</summary>
-        <p>In this example, six charged requests at 0.25 credits use 1.5 credits. Keep five shots and trim each to six seconds for a 30-second edit. On the two-credit pack, the upfront purchase is $5, the requests use $3.75 worth of credits, and 0.5 credits remain.</p>
-        <p><a data-companion-link href="./#budget=2&amp;credits=2&amp;cents=500&amp;attempts=6&amp;restored=0&amp;seconds=30&amp;duration=8&amp;creditsPerClip=0.25">Open the filled-in budget worksheet</a> or <a href="https://seedancecheap.blogspot.com/2026/11/how-many-ai-clips-do-you-need-for-30.html">read the shot-planning walkthrough</a>. Replace the example with your own accepted footage and current quote.</p>
-      </details>
-      <label for="pilot-funding">Funding route</label>
-      <select id="pilot-funding"><option value="" selected>Choose funding</option><option id="trial-funding-option" value="trial">Trial · if enabled and eligible</option><option value="paid">Paid: credits or balance</option></select>
-      <p class="muted">This free builder prepares JSON only after you choose. Trial mode never falls back to paid funding. Paid mode can use your credits or balance when you run the command separately.</p>
-      <label for="request-id">Request ID</label>
-      <input id="request-id" value="paper_boat_pilot_001" maxlength="80" spellcheck="false" autocomplete="off" aria-describedby="id-help">
-      <small id="id-help">For these command examples, use 1–80 letters, digits, underscores or hyphens. Choose an ID unused in your account for a new pilot. Keep it with the exact JSON.</small>
-      <label for="pilot-prompt">Your proposed scene prompt</label>
-      <textarea id="pilot-prompt" maxlength="3000" spellcheck="false">A single folded paper boat moves slowly across a calm pond at dawn. Keep the boat shape stable and its base in contact with the water. One gentle camera push, soft reflected light, no cuts or on-screen text.</textarea>
-      <p class="muted" style="margin-top:12px">Your choice sets <code>free_trial</code> explicitly: <code>true</code> for a trial or <code>false</code> for paid funding. Trials require both live availability and account eligibility. This pilot sets <code>auto_retry: false</code>; review retry terms before your first submission.</p>
-      <h3>The JSON you will save</h3>
-      <pre id="request-json" aria-label="Prepared request JSON"></pre>
-      <button type="button" id="download-request">Download request.json</button>
-      <p id="request-status" class="status" role="status" aria-live="polite"></p>
-      <p class="muted">Edits update the preview. Save your chosen version before submitting. If you change the model, prompt or settings for another attempt, use a new ID and keep both records. Changing this local preview does not change a previously submitted job.</p>
+      <h2 id="prepare-heading">Find the lowest price for the shot</h2>
+      <p>For a vertical text-to-video clip, compare only routes that accept a 9:16 frame and the length you want. A shorter clip may have a lower price and still be the wrong choice for your edit.</p>
+      <p>This read-only example for a shell with curl and jq lists the five lowest priced vertical options of at least eight seconds. Prices are in cents. Change the minimum duration to match your shot.</p>
+      <pre><code>curl -fsS https://seedancecheap.com/v1/models | jq '
+  [.data[]
+    | select(.duration &gt;= 8)
+    | select(.modes | index("t2v"))
+    | select(any(.available_formats[]; .ratio == "9:16"))
+    | {name, id, duration, price_cents}]
+  | sort_by(.price_cents, .duration) | .[:5]'</code></pre>
+      <p>Without jq, open the <a data-site-link href="https://seedancecheap.com/api?utm_source=github&amp;utm_medium=cookbook&amp;utm_campaign=studio_api&amp;utm_content=routes">live request builder</a>. Choose the model, duration and frame shape, then save the JSON from the displayed command. The catalog can change between visits.</p>
+      <p>Keep the exact <code>studio_</code> model ID and <code>request_id</code>. Set <code>max_price_cents</code> to the highest amount you accept. For example, 250 means $2.50. If the quote rises above your limit, review a fresh price before submitting.</p>
+      <p>Using an image? <a href="#png-reference-check">Check your PNG locally</a> before uploading it.</p>
     </section>
 
     <section class="card" aria-labelledby="png-reference-check">
@@ -125,93 +84,44 @@
       <p id="reference-png-result" class="status" role="status" aria-live="polite" aria-atomic="true">Choose a file to see its result.</p>
       <p>After the local check, follow the <a data-site-link href="https://seedancecheap.com/api?utm_source=other&amp;utm_medium=cookbook&amp;utm_campaign=api_request_guide&amp;utm_content=png_reference_check#references">private reference upload steps</a>. The API checks the file again and returns the reference ID for your recipe.</p>
     </section>
-    <section class="card" aria-labelledby="postman-preflight">
-      <h2 id="postman-preflight">Check a portrait video format in Postman</h2>
-      <figure id="format-gate" class="format-gate">
-        <video controls playsinline preload="none" width="360" height="640" poster="format-gate-poster.jpg" aria-label="The Format Gate, an eight-second animation" aria-describedby="format-gate-caption">
-          <source src="format-gate.mp4" type="video/mp4">
-          <a href="format-gate.mp4">Open the video</a>.
-        </video>
-        <figcaption id="format-gate-caption"><strong>The Format Gate.</strong> A wide card marked 1280 × 720 jams at the gate. The 720 × 1280 portrait card rolls through. SeedanceCheap made this eight-second illustration with code-rendered animation and synthesized sound. <a href="https://github.com/pesoszpesosz/seedancecheap-video-cookbook/tree/main/examples/format-gate#readme">Inspect the animation and sound source</a>.</figcaption>
-      </figure>
-      <p><a href="seedancecheap-video-preflight.postman_collection.json" download>Download the Postman collection JSON</a> and import the file into your own workspace. Send the text or image-reference GET that matches your scene.</p>
-      <p>Look for HTTP 200, a fresh observation, and the exact <code>9:16</code> and <code>720x1280</code> values in the same format row. All three tests must pass before moving on to the live quote and your funding review.</p>
-      <p>The checks use no API key, private image IDs or credits. They create no job and reserve no capacity. Each request has a link to its own live quote.</p>
-    </section>
-    <section class="card" aria-labelledby="n8n-preflight">
-      <h2 id="n8n-preflight">Check your planned format in n8n</h2>
-      <p>A ratio and size can each look valid and still be wrong together. Run this free, read-only workflow before adding a generation step.</p>
-      <ol>
-        <li>In a new n8n workflow, choose <strong>Import from URL</strong> and paste the address of the <a href="https://raw.githubusercontent.com/pesoszpesosz/seedancecheap-video-cookbook/0c0612df605796144fc7b3e5f1b7561d298a49e4/examples/n8n-format-preflight/workflow.json">tested workflow JSON</a>. You can also save it as <code>workflow.json</code> and choose <strong>Import from File</strong>.</li>
-        <li>In <strong>Choose recipe and format</strong>, set the exact <code>model</code>, <code>ratio</code> and <code>size</code> you plan to use. Leave your prompt, API key and account details out of the workflow.</li>
-        <li>Run it manually and inspect <strong>Review or wait</strong>. <code>REVIEW_FUNDING</code> means the current catalog lists the pair. Review the live price and your funding separately. <code>WAIT_FORMAT</code> means the pair is missing.</li>
-      </ol>
-      <p>Try <code>veo31-text-8s-720</code> with <code>9:16</code> and <code>720x1280</code>. Then change only the ratio to <code>16:9</code>. When both original format rows are available, the first run passes the format check and the second returns <code>WAIT_FORMAT</code>.</p>
-      <p class="muted">Each run reads the public catalog once. It makes no generation or purchase request and does not reserve capacity. <a href="https://github.com/pesoszpesosz/seedancecheap-video-cookbook/tree/main/examples/n8n-format-preflight#readme">Read all workflow decisions and inspect the source</a>.</p>
-    </section>
-
-    <section class="card" aria-labelledby="github-actions-preflight">
-      <h2 id="github-actions-preflight">Check a video format in GitHub Actions</h2>
-      <p>Inspect both hosted runs for the same eight-second Veo 3.1 text recipe. They read the public catalog before a separate funding review.</p>
-      <ul>
-        <li><a href="https://github.com/pesoszpesosz/seedancecheap-video-cookbook/actions/runs/42886382047">Passing portrait check</a> · <code>9:16</code> with <code>720x1280</code> returned <code>REVIEW_FUNDING</code>.</li>
-        <li><a href="https://github.com/pesoszpesosz/seedancecheap-video-cookbook/actions/runs/42886419914">Blocked mismatch check</a> · changing only the ratio to <code>16:9</code> returned <code>WAIT_FORMAT</code>.</li>
-      </ul>
-      <p>Copy the <a href="https://github.com/pesoszpesosz/seedancecheap-video-cookbook/blob/b8ddda43bb721d7412639df0944c88cebd60d985/examples/admission-preflight/README.md#check-a-planned-format-in-github-actions">pinned workflow example</a> to call it from your own repository. The manual runs used no API key, account details or generation credits.</p>
-      <p><a data-site-link href="https://seedancecheap.com/api?model=veo31-text-8s-720&amp;ratio=9%3A16&amp;utm_source=other&amp;utm_medium=cookbook&amp;utm_campaign=github_actions_preflight_nov10&amp;utm_content=github_actions_quote#availability">Check the current portrait quote</a> before choosing funding. The run results are point-in-time checks.</p>
-    </section>
-
     <section class="card" aria-labelledby="commands-heading">
-      <h2 id="commands-heading">Use the saved request from your terminal</h2>
-      <p>Use your studio API key in the server environment variable <code>SEEDANCECHEAP_API_KEY</code>. Keep the downloaded JSON in your working folder. No credential belongs in this page.</p>
-      <label for="command-shell">Command syntax</label>
-      <select id="command-shell"><option value="bash">Bash / macOS / Linux</option><option value="powershell">Windows PowerShell</option></select>
-      <h3>Check live admission</h3>
-      <pre id="availability-command" aria-label="Read-only availability command"></pre>
-      <p>Run this read-only GET before choosing funding. It uses no API key. Before starting a new job, check that <code>generation_status</code> is <code>available</code> and <code>available_formats</code> includes the exact <code>ratio</code> and <code>size</code> from the saved JSON. Check your account funding separately.</p>
-      <p><a href="https://github.com/pesoszpesosz/seedancecheap-video-cookbook/tree/main/examples/admission-preflight#check-the-exact-format-in-a-saved-request">Check a saved JSON file against the public catalog</a> with a local Python example. Your saved prompt stays on your device.</p>
-      <h3 id="api-account">Open API access when you’re ready</h3>
-      <p>Sign in or create an account, then open API access in the same workspace. The account page opens in a new tab so you can keep this draft open.</p>
-      <div class="actions">
-        <a class="button secondary" data-site-link target="_blank" rel="noopener" href="https://seedancecheap.com/app?classic=1&amp;utm_source=other&amp;utm_medium=cookbook&amp;utm_campaign=api_request_guide&amp;utm_content=api_access#api-access">Open account and API access</a>
-      </div>
-      <h3>1. Submit the saved JSON</h3>
-      <pre id="submit-command" aria-label="Submit command"></pre>
-      <p>Save the response and its job ID. A connection failure alone does not tell you whether the server accepted the request.</p>
-      <h3>2. Recover a response you missed</h3>
-      <pre id="recover-command" aria-label="Recover command"></pre>
-      <p>Look up the saved request first. If replay is needed, send that same ID and unchanged JSON; the documented replay returns the original job.</p>
-      <p><a href="https://github.com/pesoszpesosz/seedancecheap-video-cookbook/tree/main/examples/recover-one-job">Run the offline recovery cases</a> to see how a lost create response, a failed lookup and a ready job lead to different next steps.</p>
-      <h3>3. Check that job</h3>
-      <pre id="poll-command" aria-label="Status command"></pre>
-      <p>Replace <code>vid_YOUR_ID</code> with the ID returned by create or recovery. Space status checks, for example 30 seconds apart, and keep your application’s waiting screen tied to this job.</p>
-      <h3>4. Download after Ready</h3>
-      <pre id="download-command" aria-label="Download command"></pre>
-      <p>Download within 48 hours after delivery, before the exact expiry time shown in your studio or job receipt. Check the curl exit code before opening the file. Use the <a href="https://github.com/pesoszpesosz/seedancecheap-video-cookbook/tree/main/examples/video-delivery-check#verify-a-downloaded-mp4">local MP4 checker</a> to decode it and compare its encoded size with your request. Play the full result to judge motion and sound. <a data-companion-link href="./audio-after-trim.html">Check whether a later trim dropped audio</a>.</p>
-      <p class="muted">The JSON commands require curl 7.76 or newer for <code>--fail-with-body</code>. HTTP errors return a nonzero exit code; their saved JSON is an error receipt, not a successful job. Windows examples use <code>curl.exe</code>.</p>
+      <h2 id="commands-heading">Check the same request after a timeout</h2>
+      <p>Set <code>SDC_KEY</code> privately on your server and <code>REQUEST_ID</code> to the ID you saved. This lookup asks for the existing receipt. It cannot start a second generation.</p>
+      <pre><code>curl --fail-with-body -sS \
+  -H "Authorization: Bearer $SDC_KEY" \
+  "https://seedancecheap.com/v1/videos/by-request/$REQUEST_ID"</code></pre>
+      <p>If you have a video ID, set <code>VIDEO_ID</code> to that value and check its status directly.</p>
+      <pre><code>curl --fail-with-body -sS \
+  -H "Authorization: Bearer $SDC_KEY" \
+  "https://seedancecheap.com/v1/videos/$VIDEO_ID"</code></pre>
+      <p>Download a ready result before its expiry time using the same account key.</p>
+      <pre><code>curl --fail-with-body -sS \
+  -H "Authorization: Bearer $SDC_KEY" \
+  "https://seedancecheap.com/v1/videos/$VIDEO_ID/content" -o clip.mp4</code></pre>
+      <details>
+        <summary>Earlier format checks for Postman, n8n and GitHub Actions</summary>
+        <p id="postman-preflight">Replace old fixed model names and trial options with a current entry from <a data-site-link href="https://seedancecheap.com/v1/models">GET /v1/models</a>.</p>
+        <p id="n8n-preflight">Filter the same entry by mode, duration, price and the exact size and ratio in one available format. Stop if no entry matches.</p>
+        <p id="github-actions-preflight">Use a read-only check for automation. A successful check doesn't reserve a price or submit a job.</p>
+      </details>
     </section>
-
     <section class="card" aria-labelledby="decisions-heading">
       <h2 id="decisions-heading">Make the next decision from the receipt</h2>
       <table><thead><tr><th>What you see</th><th>Next step</th></tr></thead><tbody>
         <tr><td>Active, uncertain or waiting for a service retry</td><td>Keep the same job ID and check its status before submitting another request.</td></tr>
-        <tr><td>403 on the trial</td><td>Stop and review whether trials are enabled and your account is eligible. Trial mode does not fall back to paid generation.</td></tr>
+        <tr><td>401 or 403</td><td>Check your server key and account permissions before trying again.</td></tr>
         <tr><td>409 conflict</td><td>Compare your saved JSON. Reusing an ID with changed inputs is not a new pilot.</td></tr>
         <tr><td>429 or 503</td><td>Read the response, wait, and check the existing request before retrying.</td></tr>
         <tr><td>Confirmed failed</td><td>Check that the original charge was restored before deciding on a new attempt. <a href="#restored-charge">What to check next</a>.</td></tr>
         <tr><td>Ready</td><td>Save the MP4 and review it against your checks before using or publishing it.</td></tr>
       </tbody></table>
       <h3 id="restored-charge">After a confirmed failure</h3>
-      <p>Look up the same job ID and check its status and any retry notice. For a confirmed failed request, the original reserved charge is restored. Check your workspace credits or balance. If the status or restoration is unclear, give support the job ID and the error shown. Keep your API key private.</p>
-      <p>Once the job is final and the charge is restored, check the exact recipe, format and live quote again. If you choose another paid attempt, save it under a new request ID. Replaying the old ID with unchanged input retrieves the original job. See <a data-site-link href="https://seedancecheap.com/api?utm_source=other&amp;utm_medium=cookbook&amp;utm_campaign=api_request_guide&amp;utm_content=restored_charge#status">the live status and restoration rules</a>.</p>
-      <p>Service timing and available formats can change. The live documentation and your actual receipt take precedence over this example. Check current one-time pack totals on the <a data-site-link href="https://seedancecheap.com/price-guide?utm_source=other&amp;utm_medium=cookbook&amp;utm_campaign=api_request_guide&amp;utm_content=pricing">pricing guide</a>. The credit totals above describe fixed request recipes and are subject to current admission. Review your selected funding route in the saved JSON.</p>
-      <p><a data-companion-link href="./">Count paid attempts and approved seconds with the free calculator →</a><br><a data-companion-link href="./first-scene.html">New to prompts? Plan your first scene →</a></p>
-      <div class="actions"><a class="button" data-site-link href="https://seedancecheap.com/?utm_source=other&amp;utm_medium=cookbook&amp;utm_campaign=api_request_guide&amp;utm_content=closing_offer">Inspect the examples and current offer →</a></div>
+      <p>Compare the job ID, original charge and restored balance in your account. If anything is missing, give support the job ID and request ID. Keep your key private.</p>
+      <div class="actions"><a class="button" data-site-link href="https://seedancecheap.com/api?utm_source=github&amp;utm_medium=cookbook&amp;utm_campaign=studio_api&amp;utm_content=recovery">Check the current API guide →</a></div>
     </section>
   </main>
-  <footer>Published by SeedanceCheap, an independent platform. Prepared with Codex. This guide and builder are free; API execution requires your account and applicable entitlement or funding. The ingredient recipe was verified on November 10, 2026. See the <a data-site-link href="https://seedancecheap.com/api?utm_source=other&amp;utm_medium=cookbook&amp;utm_campaign=api_request_guide&amp;utm_content=source">public API documentation</a> for current terms. The guide prepares sample commands without executing them. Earlier films in the cookbook identify their own models and settings. See the <a href="https://curl.se/docs/manpage.html#--fail-with-body">curl documentation</a> and <a href="https://github.com/pesoszpesosz/seedancecheap-video-cookbook">inspect the source</a>.</footer>
+  <footer>Published by SeedanceCheap. <a href="./">Creator Cookbook</a> · <a href="https://github.com/pesoszpesosz/seedancecheap-video-cookbook">Inspect the source</a></footer>
 </div>
-<script type="module" src="./api-request.mjs?v=201614d83327"></script>
 <script type="module" src="./png-reference.mjs?v=201614d83327"></script>
 </body>
 </html>
