@@ -1,14 +1,16 @@
-# SeedanceCheap: AI action films, VFX and exact prompts
+# SeedanceCheap films, prompts and video API examples
+
+**[Check your reference clip for freezes and sudden changes](https://seedancecheap.com/motion-check/?utm_source=github&utm_medium=cookbook&utm_campaign=motion_check)**. Try the Neon Drive example or inspect the first 15 seconds of a clip on your own device. Play the flagged moments in context. A pause can be the setup for a joke.
 
 [Plan a match cut for free](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/match-cut.html). Line up two shots, copy both prompts and download a precise edit cue.
 
-Watch complete Seedance 2.5 action and Veo 3.1 Lite transformation films, copy the exact prompts, and see how our team edited the results. The [free creator cookbook](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/) also includes shot planners, Genjutsu source/reference/result examples and a video-cost calculator.
+Watch complete AI action and transformation films, copy the exact prompts and see how our team edited the results. The [creator cookbook](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/) includes shot planners, source footage and reference images.
 
-**Build an 8-second API pilot.** [Check live availability and the 720p Veo 3.1 text quote](https://seedancecheap.com/api?model=veo31-text-8s-720&utm_source=github&utm_medium=cookbook&utm_campaign=api_request_guide&utm_content=availability#availability), then [prepare the exact request in the free planner](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/api-request.html?model=veo31-text-8s-720&from=github#prepare-heading). API execution uses 0.25 credit when available, about $0.25 of the optional $99 upfront pack of 100 credits. The smallest pack is $2.50 for one credit.
+**[Find the lowest current quote for an eight-second portrait video](#check-video-prices-with-python)**. The Python example reads the public catalog without a key or a paid render. [Build your own request](https://seedancecheap.com/api?utm_source=github&utm_medium=cookbook&utm_campaign=live_quote#create) when you’re ready.
 
-**[Plan an eight-second video from private image references](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/api-request.html?model=veo31-ingredients-8s-720&from=github#prepare-heading).** Add one to three owned reference IDs in order and save the exact 720p request locally. Check the current format and the 0.25-credit recipe before deciding whether to run it.
+**[Compare an outfit swap with its source](https://seedancecheap.com/genjutsu?utm_source=github&utm_medium=cookbook&utm_campaign=continuity_test#outfit-swap)**. Watch the courier’s jacket, then rewind and follow the cherry on top of the cake. Download the reference and try the same continuity check on your own footage.
 
-**[Download the read-only n8n and Postman preflight files](https://github.com/pesoszpesosz/seedancecheap-video-cookbook/releases/tag/video-format-preflight-v1).** Check a saved recipe in n8n or run the [Postman portrait collection](docs/seedancecheap-video-preflight.postman_collection.json) for text and image-reference recipes. Both check the exact aspect ratio and size before you review funding. [Watch the demo and follow the setup](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/api-request.html?from=github#format-gate).
+[Check the supported inputs for image-to-video](https://seedancecheap.com/api?utm_source=github&utm_medium=cookbook&utm_campaign=image_inputs#references). The API accepts a PNG you have permission to use. For a video and reference images, use Genjutsu in Studio.
 
 **[Check a vertical crop before export](https://seedancecheap.com/tools/rooftop-crop-checker).** The rooftop sample shows a ladder grip that disappears in a 9:16 fill crop and stays visible in fit. Try the sample or open your own clip. Your file stays in the browser.
 
@@ -16,13 +18,13 @@ Watch complete Seedance 2.5 action and Veo 3.1 Lite transformation films, copy t
 
 [Watch the chair-to-buggy editing breakdown](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/seat-upgrade.html?from=github#edit). See what keeps the transformation readable, then try the three-beat exercise in the free text planner.
 
-[Compare packs against your quote and current balance](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/?from=github#pack-planner). The free planner shows upfront cash and leftover credits separately.
+[Estimate the cash needed for a project](https://seedancecheap.com/calculator?utm_source=github&utm_medium=cookbook&utm_campaign=project_budget). Use the USD quote for your settings and the amount already in your Studio balance.
 
 [Subscribe in your feed reader](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/feed.xml) for new films and practical breakdowns.
 
 **Published by the SeedanceCheap team, with Codex.** Films feature AI-generated fictional adults and staged action. Each page identifies its model, delivered file and production steps. Prompts describe the intended scene; inspect the entire returned film to judge what happened.
 
-The earlier budget-model promotion remains paused while its model identity is verified. [Read the dated pricing note](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/hd-video-workflows.html#current-price) for that offer.
+**A note on older examples.** The films record what we received at the time. We paused an earlier budget offer while checking the model identity. Archived offers, Classic API examples and older worksheets use historical prices. Check [current top-ups](https://seedancecheap.com/price-guide?utm_source=github&utm_medium=cookbook&utm_campaign=studio_quotes#packs) and your live Studio quote before planning a new shoot.
 
 [Download the free Action Starter v2 (13.8 MB ZIP)](https://github.com/pesoszpesosz/seedancecheap-video-cookbook/releases/download/action-starter-v2/seedancecheap-action-starter-v2.zip): four exact prompts, our actual Genjutsu inputs, and three editing recipes. New: the complete cake comedy, clean 720p master and Kokoro WAV for trying the three-cut edit offline. Extract it and open START-HERE.txt. No account is needed to inspect the pack; generation and editing are separate activities. [See the release and complete films](https://github.com/pesoszpesosz/seedancecheap-video-cookbook/releases/tag/action-starter-v2).
 
@@ -38,7 +40,7 @@ Before scoring a chase, mark the first move, the hardest impact and the reveal. 
 
 <a href="https://pesoszpesosz.github.io/seedancecheap-video-cookbook/casting-reference.html?from=github"><img src="docs/casting-cobalt-and-gold.jpg" width="260" alt="Our fictional adult casting reference: cobalt hat, sculpted ivory jacket, gold mask and magenta tailcoat."></a>
 
-[Download the original image and copy the exact prompt](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/casting-reference.html?from=github). This still was made in our own included image generator at the 1K setting, using 0 extra image credits. Included image access unlocks after one completed AI video; up to 1,000 images a day are shared by all customers, subject to capacity.
+[Download the original image and copy the exact prompt](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/casting-reference.html?from=github). We made this still with the 1K setting. Check the image tool in Studio for the current quote.
 
 The guide shows the requested 9:16 frame and actual 768 × 1376 output, describes the two fictional adults, and offers the complete text as a copyable prompt or TXT download. This is an image workflow; motion generation is a separate action with its own quote. No account is needed to inspect the guide or download its files.
 
@@ -52,7 +54,7 @@ Silent preview. **[Compare the complete 6.4-second comedy and 18.9-second source
 
 **[Make both covers in one pass with Brand Canvas](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/make-a-scene.html?from=github#brand-canvas).** Our native browser tool exported two original-size 720p covers with no generation credits used. Download the editable project or finished cover ZIP, then import the project to try your own text and logo. The source frames are from our earlier AI footage; Canvas editing and export are separate from generating new footage.
 
-This cut combines our earlier Genjutsu footage, a completed local Kokoro voice and a native **Studio 2 Video Editor** export. Captions and sound normalization were finished locally. The voice plus export used 0.75 credit: about **$0.74** allocated from the optional **$99 upfront pack of 100 credits**, exactly $0.7425. Source generation, references, local finishing and extra versions are separate. The linked recipe records the completed quotes and current voice-capacity limitation; check availability before adding credits.
+We combined our earlier Genjutsu footage, a local Kokoro voice and a **Studio 2 Video Editor** export. We finished the captions and normalized the sound locally. Budget separately for source generation, references, voice and any extra versions.
 
 [Open the Studio 2 Video Editor](https://seedancecheap.com/studio2/?utm_source=github&utm_medium=cookbook&utm_campaign=protect_the_cake_nov5&utm_content=readme_editor#editor). Use an existing clip in your media library and read the recipe first, then review the complete quote before starting an export.
 
@@ -66,7 +68,7 @@ Seven matched cuts alternate our earlier action source and blue-jacket guided re
 
 [Watch The Cherry Stays and jump straight to the 14-frame cake insert](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/the-cherry-stays.html?from=github). The 10.25-second edit shows how a single prop can survive an outfit swap.
 
-The final native editor export quoted 0.5 credit. We made two export versions, quoting 1 credit in total, to improve the cake reveal. Source generation and reference creation are separate; no new AI generation was used for this edit. Review the dated availability notice and your current complete quote before buying credits.
+We made two edits from the same material to improve the cake reveal. Try pausing on the insert to check which details survived the edit.
 
 ## Two Chases. Two Priorities: the 14.2-second action reel
 
@@ -74,7 +76,7 @@ A car vault. A wet-road drift. Then a red light and a coffee worth protecting.
 
 [Watch the complete 720p reel and five-cut recipe](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/action.html#two-chases). Made from our Green Means Go and Night Run films in our **Studio 2 Video Editor**, with original generated audio, scene captions and no upscaling. The page links to both source-film prompts.
 
-The native editor export used **0.5 credit**, separately from the source generations. Before buying generation credits, [check the dated availability notice and pack terms](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/action.html).
+[Check the current pricing guide](https://seedancecheap.com/price-guide?utm_source=github&utm_medium=cookbook&utm_campaign=edit_budget#packs). Count any editor charges separately from the cost of making the source clips.
 
 ## Green Means Go: a chase with one very polite interruption
 
@@ -110,19 +112,19 @@ The person, seat and desert stay broadly consistent. Some components appear rath
 
 <a href="https://pesoszpesosz.github.io/seedancecheap-video-cookbook/action.html#scene-delivery"><img src="docs/action-delivery-poster.jpg" width="280" alt="A courier ducks an incoming punch while protecting a red delivery bag in our fictional AI action scene. Watch the complete 720p clip."></a>
 
-At our October 25, 2026 quote check, **15s / 720p Seedance 2.5 used 1 credit**, allocating **$0.99 per matching request from the $99 upfront pack of 100 credits**. This is a dated price snapshot. Check the selected format, live capacity and complete quote in Studio before buying or generating. Retakes and reference creation cost separately.
+We checked the original quote on October 25, 2026. Pricing and available options have changed since that test.
 
 This is our internal Seedance 2.5 model example: one text prompt, requested at 720p with audio, received at 720 × 1280. The complete 15.072-second original is shown unchanged, with no cuts or added upscaling. It is an internal model test with fictional AI adults and staged action; it did not test customer checkout or delivery.
 
-[Copy the exact submitted prompt](docs/action-delivery-original-prompt.txt). In Studio 2, choose Video → Seedance 2.5 → Text to video → 15 seconds → 720p → 9:16. Paste it into Scene direction and review the current quote. [Open Studio 2](https://seedancecheap.com/studio2/?utm_source=github&utm_medium=cookbook&utm_campaign=hd_action_oct27&utm_content=readme#generate).
+[Copy the exact submitted prompt](docs/action-delivery-original-prompt.txt). To try a similar shot, look for a portrait text-to-video option at 720p in [Studio](https://seedancecheap.com/studio2/?utm_source=github&utm_medium=cookbook&utm_campaign=action_example#generate). We requested 15 seconds for the original.
 
 The showcase also preserves the earlier fight study: an 8.4-second edit from a historical 30-second generation, with upscaling and sound editing disclosed. Each example has its own source notes. New results can differ from these examples.
 
 ## 1080p delivered output, one complete result
 
-[Inspect HD examples and review live video pricing](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/hd-video-workflows.html). The guide documents complete earlier AI films, Genjutsu inputs and dated plan examples. Its new budget-model promotional price is paused during verification; review your selected model and complete quote before purchasing.
+[Inspect the HD examples](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/hd-video-workflows.html). The guide documents earlier AI films, Genjutsu inputs and their historical costs.
 
-[Watch our eight-second Veo 3.1 example](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/native-1080p.html): the original 1080x1920 file, exact prompt, observed Studio 2 quote and matching settings. One internal test. The saved request selected supplier upscaling to 1080p; native generation resolution is not verified. No local cuts or video resizing were applied. The requested final umbrella inversion is missing and the original audio is quiet. The page shows both limitations. Matching requests use 0.25 credit, allocating $0.2475 (about $0.25) with $99 upfront for 100 credits; no customer purchase is claimed.
+[Watch our eight-second Veo 3.1 example](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/native-1080p.html). We requested supplier upscaling and received a 1080 × 1920 file. The native generation resolution is unverified. In this uncut clip, the umbrella never turns inside out as requested and the original audio is quiet. The page includes the prompt and the original download.
 
 ## One idea. Three directions.
 
@@ -152,7 +154,7 @@ The boat is a compact subject/action/camera prompt. The car adds moving reflecti
 
 [Open the free two-shot continuity worksheet](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/continuity.html). Keep shared character and scene details, write the end-to-start handoff, and review the actual moving pair in your editor. Edit and download your plan or use the [blank text worksheet](docs/continuity.txt). No sign-in, uploads or generation is required.
 
-The doorway example is a proposed plan, not tested footage. Reference-image and frame controls depend on your chosen tool; text descriptions and reused frames cannot guarantee identical faces or a seamless cut. The linked SeedanceCheap builder is for text planning of fictional adult characters; video generation is separate. Reference acceptance varies by model and mode. Genjutsu and selected Omni modes offer their own video-guidance paths; inspect the selected tool's input labels in Studio before preparing references. A reference is not a guarantee of a seamless continuation.
+The doorway example is a planning exercise. The character builder helps with text descriptions of fictional adults. Check which reference controls your chosen tool offers, then compare the face, clothing and camera angle on both sides of the cut.
 
 ## Plan an AI car shot
 
@@ -168,39 +170,67 @@ The diagrams and prompt are planning exercises, not generated footage or a teste
 
 ## Budget for footage you can use
 
-[Compare Genjutsu billing and selected competitor plans](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/genjutsu-cost.html). The metered-seconds worksheet adds provider-quoted billed input and output seconds, paid retakes and confirmed full restorations, then divides usage by approved unique output. Dated Higgsfield, Runway and Luma examples include their distinct tasks and payment commitments; they are not a matched quality ranking or a current SeedanceCheap generation quote.
+[Review Genjutsu inputs and prices by length](https://seedancecheap.com/genjutsu?utm_source=github&utm_medium=cookbook&utm_campaign=remix_budget). Clip length, resolution and route can change the quote. Include the takes you paid for and discarded in your project cost.
 
-[Open the free usable-footage calculator](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/). Enter charged paid attempts, confirmed restored credits and the unique seconds you approved. It reports allocated generation cost, cost per approved second, minimum whole-pack cash and unused credits separately. Creative rejects stay in the budget; a credit restoration is not a cash refund. Free trials and editing costs are excluded.
+[Open the current project calculator](https://seedancecheap.com/calculator?utm_source=github&utm_medium=cookbook&utm_campaign=project_quote). Enter the Studio quote and duration, then budget for your expected number of attempts.
 
-The calculator starts with a custom one-credit request assumption. Enter the charge from a verified, available model's complete quote and select your pack or custom rate. The new budget option's Seedance 2.5 promotional price and presets are paused while its model identity is verified. Earlier format presets and shared budgets remain available as historical calculations. Use separate batches for different request rates. Calculations stay in your browser: no login, uploads, analytics or external scripts. The calculator is an educational companion with [inspectable source](docs/). Minimum whole-pack cash assumes no starting balance and completed restorations; actual receipts, timing, taxes and fees can differ.
+**Worked example.** Three takes at a $2.50 Studio quote use $7.50 of balance. If you have already bought the $40 top-up for $50 in Studio value, those takes use $6 of your payment. Keep 12 unique seconds across all three takes and your footage costs $0.50 per approved second before editing.
 
-Use **Share this budget** to create a link that opens the same numbers and selected rate. [Open the six-attempt, two-restoration example](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/#budget=1&credits=5&cents=1125&attempts=6&restored=2&seconds=18&duration=30): $9 allocated usage, $11.25 minimum cash at that selected pack, and $0.50 per approved second. Links preserve the rate snapshot rather than promising it will remain the live offer. Share only budget numbers you want others to see.
+Keep the cash paid upfront and the value used on the project separate. Unspent Studio balance can fund another shot.
 
-[Open a hypothetical half-credit batch](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/#budget=2&credits=5&cents=1125&attempts=6&restored=1&seconds=18&duration=15&creditsPerClip=0.5): six 15-second attempts, one credit restored for two attempts and 18 approved seconds allocate $4.50, or $0.25 per approved second. Minimum cash at the selected five-credit pack remains $11.25. These examples assume equal approved seconds; they do not establish equal model quality. Old shared links retain their original one-credit-per-clip assumption, including custom durations.
+For older budget links, use the saved figures only to reproduce the original calculation. Some presets refer to retired packs.
 
 For alternatives you have already reviewed, [compare up to three workflows with editing time](https://seedancecheap.com/calculator?utm_source=github&utm_medium=cookbook&utm_campaign=usable_footage_calculator&utm_content=reviewed_costs#usable-costs). Our separate free worksheet uses actual consumed request cost, accepted shots/seconds and optional editing minutes at your hourly rate. Download a CSV without signing up. Entered figures stay in the page and are not sent to us; optional action measurement follows that site's privacy choices. It does not predict the next take or establish equivalent quality.
 
+## Check video prices with Python
+
+Which available text-to-video option has the lowest listed price for eight seconds at 720 × 1280? This Python 3 example sends one public GET request, filters for the exact portrait format and prints the lowest quote. It needs no API key and creates no job.
+
+```python
+import json
+from urllib.request import Request, urlopen
+
+url = "https://seedancecheap.com/v1/models"
+headers = {"Accept": "application/json", "User-Agent": "SeedanceCheap-Cookbook/1.0"}
+with urlopen(Request(url, headers=headers), timeout=15) as response:
+    rows = json.load(response)["data"]
+
+matches = [
+    row for row in rows
+    if row["generation_status"] == "available"
+    and row["duration"] == 8
+    and "t2v" in row["modes"]
+    and any(f["ratio"] == "9:16" and f["size"] == "720x1280"
+            for f in row["available_formats"])
+]
+if matches:
+    best = min(matches, key=lambda row: row["price_cents"])
+    print(best["name"], best["id"], f'${best["price_cents"] / 100:.2f}')
+else:
+    print("No matching option right now.")
+```
+
+The result is a snapshot. Refresh [the request builder](https://seedancecheap.com/api?utm_source=github&utm_medium=cookbook&utm_campaign=read_only_catalog#create) before submitting. Set `max_price_cents` to your maximum price for that one clip. For example, `250` caps the request at $2.50. Running a generation command with your key can spend your Studio balance.
+
 ## Recover the same API job
 
-[Open the free API request guide](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/api-request.html). Prepare a text-only pilot JSON locally, save its request ID, and use the create, recovery, status and download examples in Bash or Windows PowerShell. If a create response is lost, look up the saved request ID first.
+Save the exact payload and a unique `request_id` for each new clip. After a lost response, look up the original with `GET /v1/videos/by-request/{request_id}` before retrying. Keep the same payload and ID for the same request. A new ID can create a second charge. [See the status and download commands](https://seedancecheap.com/api?utm_source=github&utm_medium=cookbook&utm_campaign=recover_job#status).
 
 [Run the offline recovery cases](examples/recover-one-job/). The example checks the original request ID and a digest of the saved JSON, then classifies 13 synthetic lookup results without making an API call.
 
-The builder lists standard Seedance 2.0 (15 seconds, 0.5 credit), Seedance 2.5 (30 seconds, 1 credit), and two eight-second Veo 3.1 options. The linked pilot selects `veo31-text-8s-720` at 0.25 credit. The legacy `veo-3.1` option is listed at 0.5 credit. Check the exact recipe ID, format and current quote before submitting. The JSON keeps the model, duration and selected 720p format together. Save a new request ID for changed inputs. Changing the local preview leaves existing jobs untouched.
+For new requests, choose an ID from the current `GET /v1/models` result and check that its mode, duration, ratio and size match. Older Classic model IDs in the archive may be unavailable.
 
-Use the guide’s model-specific link or read-only status command before submitting or buying credits. Check that live admission lists the exact ratio and size in your saved request. If availability is unavailable or unknown, wait before starting a new job and keep any existing request ID unchanged.
+Keep your API key on your server. Save ready files before their `expires_at` time.
 
-The builder asks for no API key and sends no generation request. Choose funding explicitly before JSON is prepared. The Veo 3.1 recipe requires a paid selection. Trial mode requires trials to be enabled and your account eligible, and never falls back to paid funding. Paid mode can use your credits or balance when you run the command separately. The pilot opts out of automatic service retries. One successful introductory trial, when available, is shared across both models. Check current funding terms and model admission in the [live documentation](https://seedancecheap.com/api?utm_source=github&utm_medium=cookbook&utm_campaign=api_request_guide&utm_content=readme). No generation was performed for this guide. The historical scenes in this cookbook are Seedance 2.5 examples, not proof of Seedance 2.0 output.
+## Earlier format checks and offline examples
 
-## Check admission before requesting a video
+[Download the Python preflight example and 20 synthetic cases](examples/admission-preflight/). These examples illustrate input validation. For a current price or model ID, use the catalog example above.
 
-[Download the Python preflight example and 20 synthetic decision cases](examples/admission-preflight/). Run the checks with Python's standard library, then read the [original guide](https://seedancecheap.gitbook.io/seedancecheap-docs/) for the response fields and limitations. This code handles already-loaded dictionaries locally; it does not check live capacity, submit a request, charge an account or retry a job.
+[Compare a saved request with the catalog](examples/admission-preflight/#check-the-exact-format-in-a-saved-request). The local checker sends no prompt or generation request.
 
-[Compare a saved request with the public catalog](examples/admission-preflight/#check-the-exact-format-in-a-saved-request). The local checker requires the exact recipe, ratio and size to match before you review funding. It sends no prompt or generation request.
+[Read the n8n workflow](examples/n8n-format-preflight/) or [download the archived Postman portrait collection](docs/seedancecheap-video-preflight.postman_collection.json). The older examples reference Classic recipes. An unavailable result means you should stop and review the current catalog.
 
-[Import the read-only n8n workflow](examples/n8n-format-preflight/) to run the same format check before an automated job. Tested with n8n 2.46.7.
-
-> [Check the same exact pair in GitHub Actions](examples/admission-preflight/#check-a-planned-format-in-github-actions). The reusable workflow reads the public catalog and blocks an unsupported format.
+[Check a planned format in GitHub Actions](examples/admission-preflight/#check-a-planned-format-in-github-actions). Confirm the recipe and format still exist before using a saved example.
 
 ## Count original requests separately from retries
 
@@ -232,20 +262,19 @@ For recurring fictional characters, keep a fixed text description and restate ea
 
 ## Try a scene in SeedanceCheap
 
-[Inspect the examples and open the Studio](https://seedancecheap.com/?utm_source=github&utm_medium=cookbook&utm_campaign=creator_value_oct06&utm_content=cookbook_start). Check the selected model, input mode, exact format and credit cost in Studio before purchasing or submitting a new generation. Trial access, where offered, depends on current availability and account eligibility. Funded requests use one-time packs, paid by card or crypto, with no subscription:
+[Open Studio](https://seedancecheap.com/studio2/?utm_source=github&utm_medium=cookbook&utm_campaign=cookbook_start#generate). Pick a model, input mode, clip length and format to see your full USD quote. These one-time top-ups were checked on December 27, 2026.
 
-| Credits | Pack total (USD) | Price per credit (USD) |
-| --- | ---: | ---: |
-| 1 | 2.50 | 2.50 |
-| 2 | 5.00 | 2.50 |
-| 5 | 11.25 | 2.25 |
-| 10 | 20.00 | 2.00 |
-| 20 | 30.00 | 1.50 |
-| 100 | 99.00 | 0.99 |
+| Pay (USD) | Studio balance added (USD) | Cost per $2.50 of Studio value |
+| ---: | ---: | ---: |
+| $2.50 | $2.50 | $2.50 |
+| $5.00 | $5.00 | $2.50 |
+| $11.50 | $12.50 | $2.30 |
+| $22.00 | $25.00 | $2.20 |
+| $40.00 | $50.00 | $2.00 |
 
-The $0.99 rate is per credit and requires the $99 pack. A credit is not a fixed number of videos: each selected mode has its own charge. New Veo 3.1 and Omni Flash tools are listed from 0.25 credit, with availability checked separately. Start with one short request and review the actual result before deciding to make another. Check [the current offer](https://seedancecheap.com/buy?utm_source=github&utm_medium=cookbook&utm_campaign=one_idea_oct22&utm_content=cookbook_pricing) before purchasing; this pack-price snapshot was checked October 22, 2026.
+A $40 top-up covers twenty clips **if each quote is $2.50**. At a $4.85 quote, one clip uses $3.88 of that payment. Check [the current pricing guide](https://seedancecheap.com/price-guide?utm_source=github&utm_medium=cookbook&utm_campaign=studio_quotes#packs) before buying.
 
-Start with text-to-video and check live input availability before planning around a reference. Reference acceptance varies by model and mode; use the selected tool's input labels. Veo modes can offer start frames, start/end frames or ingredient images. Genjutsu and selected Omni modes offer video guidance; the linked action showcase includes our own source clip and guided result. Exact likeness, voices and choreography are not guaranteed. Check current formats, funding terms and wait estimates in Studio; historical samples do not establish current availability. Delivered private MP4s are available for 48 hours after delivery; check the exact expiry timestamp in your studio. Reference uploads expire separately after 24 hours. Confirmed technical failures restore the original generation credit or charge, rather than automatically refunding a pack purchase in cash.
+Review one short take before commissioning a batch. Check the face, props and action against your brief. Save ready files before the expiry shown in Studio.
 
 ## Sources
 
@@ -257,7 +286,7 @@ Before a site release, run `npm run prepare:site`, then `npm test`. Preparation 
 
 With Node.js installed, run `npm start` and open `http://localhost:8080`. This dependency-free preview serves the existing calculator and guides from `docs/`; it does not submit API requests, collect API keys, install dependencies or generate media. Run `npm test` to check the examples. The same launch command is suitable for a public StackBlitz import.
 
-[Open the editable calculator on StackBlitz](https://stackblitz.com/edit/seedancecheap-usable-video-cost?file=index.html). This standalone copy reuses the calculator above and links to the existing public guides; it does not generate footage or establish current model availability.
+[Open the archived StackBlitz calculator](https://stackblitz.com/edit/seedancecheap-usable-video-cost?file=index.html) to inspect its code. Use the [current calculator](https://seedancecheap.com/calculator?utm_source=github&utm_medium=cookbook&utm_campaign=archived_worksheet) for new work because the archived pack presets are out of date.
 
 To refresh that existing project, run `npm run export:stackblitz -- /path/to/index.html` after site preparation. The exporter uses the canonical page and the same four calculator modules, resolves public assets, retains StackBlitz attribution and shares budgets through the stable public cookbook URL. Review the exported file, then replace only the existing project's `index.html` through its owner editor; do not fork another project.
 
@@ -268,6 +297,5 @@ To prepare the current calculator for a Hugging Face Static Space, run `npm run 
 Run `node scripts/update-discovery.mjs` after adding or changing a page's title or description. It updates canonical URLs, share metadata and the discovery maps without changing page bodies or inventing modification dates. The [XML sitemap](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/sitemap.xml) includes video metadata. The [plain-text sitemap](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/sitemap-pages.txt) lists the same canonical pages. Pages use the existing SeedanceCheap logo by default; the scene-planner campaign declares its original candy artwork and explicit artwork disclosure for sharing.
 
 After Pages deploys a reviewed revision, send its new or substantively updated page to IndexNow with `npm run notify:index -- <deployed-commit-sha> <page.html>`. The command requires the live HTML to match Git, with the same canonical URL listed in the public sitemap. It stores a receipt under Git's shared directory so worktrees skip the same page revision on a rerun. Use the same explicit third argument for a shared receipt directory when working from separate clones. A lost response remains recorded as uncertain. IndexNow acceptance means the URL was received for processing. Search indexing is verified separately.
-
 
 This is a GitHub project site. A `robots.txt` inside this project would not control crawling of the host. Sitemap availability and share metadata do not prove search-engine indexing, ranking, qualified visitors or purchases.
