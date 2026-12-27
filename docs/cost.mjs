@@ -1,7 +1,7 @@
 export const packs = [
   { credits: 1, cents: 250 }, { credits: 2, cents: 500 },
-  { credits: 5, cents: 1125 }, { credits: 10, cents: 2000 },
-  { credits: 20, cents: 3000 }, { credits: 100, cents: 9900 },
+  { credits: 5, cents: 1150 }, { credits: 10, cents: 2200 },
+  { credits: 20, cents: 4000 },
 ];
 
 export function planCreditPacks({ creditsPerRequest, attempts, balance }) {

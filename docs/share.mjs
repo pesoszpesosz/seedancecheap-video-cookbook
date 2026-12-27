@@ -1,5 +1,5 @@
-import { calculate } from './cost.mjs?v=201614d83327';
-import { worksheetSource } from './links.mjs?v=201614d83327';
+import { calculate } from './cost.mjs?v=d151da2652d1';
+import { worksheetSource } from './links.mjs?v=d151da2652d1';
 
 const fields = ['credits', 'cents', 'attempts', 'restored', 'seconds', 'duration'];
 

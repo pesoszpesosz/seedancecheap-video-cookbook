@@ -1,6 +1,6 @@
-import { packs, clipTerms, calculate, planCreditPacks } from './cost.mjs?v=201614d83327';
-import { applyWorksheetLinks, worksheetLink } from './links.mjs?v=201614d83327';
-import { readSharedBudget, sharedBudgetLink } from './share.mjs?v=201614d83327';
+import { packs, calculate, planCreditPacks } from './cost.mjs?v=d151da2652d1';
+import { applyWorksheetLinks } from './links.mjs?v=d151da2652d1';
+import { readSharedBudget, sharedBudgetLink } from './share.mjs?v=d151da2652d1';
 
 applyWorksheetLinks(document, location.search);
 
@@ -14,19 +14,6 @@ function render() {
   const custom = $('pack').value === 'custom';
   $('custom-fields').hidden = !custom;
   const pack = custom ? { credits: number('pack-credits'), cents: Math.round(number('pack-price') * 100) } : packs[Number($('pack').value)];
-  const model = $('model').value;
-  const terms = clipTerms[model];
-  $('duration').readOnly = Boolean(terms);
-  $('credits-per-clip').readOnly = Boolean(terms);
-  if (terms) {
-    $('duration').value = terms.duration;
-    $('credits-per-clip').value = terms.creditsPerClip;
-  }
-  $('restored').step = terms ? String(terms.creditsPerClip) : 'any';
-  const destination = !terms || model.startsWith('seedance-2.5')
-    ? 'https://seedancecheap.com/studio2/?utm_medium=calculator&utm_campaign=usable_footage_calculator&utm_content=model_availability#generate'
-    : `https://seedancecheap.com/app.html?model=${model}&utm_medium=calculator&utm_campaign=usable_footage_calculator&utm_content=model_availability`;
-  $('model-availability').href = worksheetLink(destination, location.search, document.referrer);
   $('shared-budget').hidden = true;
   currentBudget = null;
   $('share-budget').disabled = true;
@@ -59,7 +46,7 @@ form.addEventListener('submit', event => event.preventDefault());
 form.addEventListener('input', render);
 form.addEventListener('change', render);
 $('example').addEventListener('click', () => {
-  $('model').value = 'custom'; $('duration').value = '15'; $('credits-per-clip').value = '1'; $('attempts').value = '3'; $('restored').value = '0'; $('seconds').value = '15';
+  $('duration').value = '15'; $('credits-per-clip').value = '1'; $('attempts').value = '3'; $('restored').value = '0'; $('seconds').value = '15';
   render();
 });
 $('restore-defaults').addEventListener('click', () => { form.reset(); render(); });
@@ -79,8 +66,6 @@ function loadSharedBudget(moveToWorksheet = true) {
     if (shared) {
       const preset = packs.findIndex(pack => pack.credits === shared.credits && pack.cents === shared.cents);
       $('pack').value = preset < 0 ? 'custom' : String(preset);
-      // A numeric shared budget does not establish the model that produced it.
-      $('model').value = 'custom';
       $('pack-credits').value = shared.credits;
       $('pack-price').value = (shared.cents / 100).toFixed(2);
       $('attempts').value = shared.attempts;
@@ -88,7 +73,7 @@ function loadSharedBudget(moveToWorksheet = true) {
       $('seconds').value = shared.seconds;
       $('duration').value = shared.duration;
       $('credits-per-clip').value = shared.creditsPerClip ?? 1;
-      $('shared-notice').textContent = 'Shared numeric budget loaded. Its numbers do not establish model identity or current availability; review a live quote before purchasing.';
+      $('shared-notice').textContent = 'Shared budget loaded at its original prices. Those offers may have expired. Reset for the latest worksheet or check the current USD quote.';
       $('shared-notice').hidden = false;
       if (moveToWorksheet) {
         const heading = $('input-heading');

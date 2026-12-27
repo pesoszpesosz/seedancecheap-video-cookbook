@@ -1,4 +1,4 @@
-import { applyWorksheetLinks, isWorksheetChannel } from './links.mjs?v=201614d83327';
+import { applyWorksheetLinks, isWorksheetChannel } from './links.mjs?v=d151da2652d1';
 
 export const pilotModels = {
   'seedance-2.5': {duration:30, credits:1},
