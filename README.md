@@ -1,5 +1,7 @@
 # SeedanceCheap films, prompts and video API examples
 
+**[Try The Early Save, a nine-second football skit](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/football-skit.html)**. The goalkeeper guesses before the kick. Follow the pitch diagram, [download the prompt](docs/football-skit.txt) and compare two edits of the pause before the goal.
+
 **[Check your reference clip for freezes and sudden changes](https://seedancecheap.com/motion-check/?utm_source=github&utm_medium=cookbook&utm_campaign=motion_check)**. Try the Neon Drive example or inspect the first 15 seconds of a clip on your own device. Play the flagged moments in context. A pause can be the setup for a joke.
 
 [Plan a match cut for free](https://pesoszpesosz.github.io/seedancecheap-video-cookbook/match-cut.html). Line up two shots, copy both prompts and download a precise edit cue.
